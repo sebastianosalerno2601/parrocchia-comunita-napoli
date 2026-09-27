@@ -586,39 +586,3 @@ html[data-church] body {
     transition: none;
   }
 }
-
-/* Popup Festa della Purità */
-.festa-purita-popup-backdrop {
-  animation: festa-purita-fade-in 0.4s ease-out both;
-}
-
-.festa-purita-popup-panel {
-  animation: festa-purita-rise-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@keyframes festa-purita-fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-
-@keyframes festa-purita-rise-in {
-  from {
-    opacity: 0;
-    transform: translateY(24px) scale(0.985);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .festa-purita-popup-backdrop,
-  .festa-purita-popup-panel {
-    animation: none;
-  }
-}
