@@ -15,6 +15,7 @@ const MENU_EXTRA: { href: string; label: string }[] = [
   { href: "/orari", label: "Orari" },
   { href: "/caritas", label: "Caritas" },
   { href: "/eventi", label: "Eventi" },
+  { href: "/meditazione-avvento", label: "Avvento" },
 ];
 
 function MenuGlyph({ open }: { open: boolean }) {
@@ -144,6 +145,12 @@ export function Navbar() {
           </Link>
           <Link href="/eventi" className="nav-pill font-display text-lg font-medium">
             Eventi
+          </Link>
+          <Link
+            href="/meditazione-avvento"
+            className="nav-pill font-display text-lg font-medium"
+          >
+            Avvento
           </Link>
           {parrocchie.map((p) => (
             <Link

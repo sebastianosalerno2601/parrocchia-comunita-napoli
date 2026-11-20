@@ -14,6 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/orari",
     "/caritas",
     "/eventi",
+    "/meditazione-avvento",
     "/privacy-policy",
     "/cookie-policy",
     "/chiese/sant-arcangelo-armieri",

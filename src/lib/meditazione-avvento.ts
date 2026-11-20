@@ -1,0 +1,74 @@
+/** Testo della canzone fissa «C'è Tempo» (player nuvola). */
+export const CANZONE_CE_TEMPO_TESTO = `Dicono che c'è un tempo per seminare
+E uno che hai voglia ad aspettare
+Un tempo sognato che viene di notte
+E un altro di giorno, teso, come un lino a sventolare
+C'è un tempo negato e uno segreto
+Un tempo distante che è roba degli altri
+Un momento che era meglio partire
+E quella volta che noi due era meglio parlarci
+C'è un tempo perfetto per fare silenzio
+Guardare il passaggio del sole d'estate
+E saper raccontare ai nostri bambini quando
+È l'ora muta delle fate
+C'è un giorno che ci siamo perduti
+Come smarrire un anello in un prato
+E c'era tutto un programma futuro che
+Che non abbiamo avverato
+È tempo che sfugge, niente paura
+Che prima o poi ci riprende
+Perché c'è tempo, c'è tempo c'è tempo, c'è tempo
+Per questo mare infinito di gente
+Dio, è proprio tanto che piove
+E da un anno non torno
+Da mezz'ora sono qui arruffato
+Dentro una sala d'aspetto di un tram che non viene
+Non essere gelosa di me, della mia vita
+Non essere gelosa di me
+Non essere mai gelosa di me
+C'è un tempo d'aspetto, come dicevo
+Qualcosa di buono che verrà
+Un attimo fotografato, dipinto, segnato
+E quello dopo perduto via
+Senza nemmeno voler sapere come sarebbe stata
+La sua fotografia
+C'è un tempo bellissimo, tutto sudato
+Una stagione ribelle
+L'istante in cui scocca l'unica freccia
+Che arriva alla volta celeste e trafigge le stelle
+È il giorno che tutta la gente
+Si tende la mano
+Ed è il medesimo istante per tutti che sarà benedetto,
+Io credo da molto lontano
+È il tempo che è finalmente
+O quando ci si capisce
+Un tempo in cui mi vedrai accanto a te nuovamente
+Mano alla mano
+E che buffi saremo
+Se non ci avranno nemmeno
+Avvisato
+Dicono che c'è un tempo per seminare
+E uno più lungo per aspettare
+Io dico che c'era un tempo sognato
+Che bisognava sognare`;
+
+export const CANZONE_CE_TEMPO_SRC = "/music-meditation/ce-tempo.mp3";
+
+export const CANZONE_CE_TEMPO_TITOLO = "C'è Tempo";
+
+/**
+ * Meditazioni quotidiane (audio + foto).
+ * Appariranno dalla data/ora indicata (Europe/Rome, tipicamente ore 21:00).
+ * Verranno aggiunte quando le riceverai.
+ */
+export type MeditazioneGiorno = {
+  id: string;
+  /** ISO 8601 con offset o Z — es. "2026-11-30T21:00:00+01:00" */
+  unlockAt: string;
+  titolo: string;
+  audioSrc?: string;
+  immagini: string[];
+  testo?: string;
+};
+
+export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [];

@@ -586,3 +586,236 @@ html[data-church] body {
     transition: none;
   }
 }
+
+/* —— Meditazione d'avvento: nuvoletta flottante —— */
+.meditazione-cloud-float {
+  position: fixed;
+  z-index: 110;
+  left: max(0.75rem, env(safe-area-inset-left, 0px));
+  bottom: max(0.85rem, env(safe-area-inset-bottom, 0px));
+  display: flex;
+  width: min(22.5rem, calc(100vw - 5.5rem));
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.55rem;
+  pointer-events: none;
+}
+
+.meditazione-cloud-float > * {
+  pointer-events: auto;
+}
+
+.meditazione-cloud-lyrics {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(28, 25, 23, 0.1);
+  background: rgba(255, 254, 251, 0.96);
+  padding: 0.85rem 1rem;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 16px 40px rgba(28, 25, 23, 0.12);
+  backdrop-filter: blur(10px);
+}
+
+.meditazione-cloud {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  border-radius: 2rem 2.4rem 1.85rem 2.1rem;
+  border: 1px solid rgba(28, 25, 23, 0.08);
+  background:
+    radial-gradient(ellipse 70% 55% at 30% 20%, rgba(255, 255, 255, 0.95), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 75% 30%, rgba(255, 254, 251, 0.9), transparent 50%),
+    linear-gradient(165deg, #fffefb 0%, var(--paper) 45%, var(--paper-deep) 100%);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.95) inset,
+    0 14px 36px rgba(28, 25, 23, 0.12),
+    0 4px 14px rgba(139, 105, 20, 0.08);
+  animation: meditazione-cloud-drift 7s ease-in-out infinite;
+}
+
+.meditazione-cloud__puff {
+  pointer-events: none;
+  position: absolute;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 35% 30%,
+    rgba(255, 255, 255, 0.95),
+    rgba(247, 244, 239, 0.55) 55%,
+    transparent 72%
+  );
+  filter: blur(0.5px);
+  z-index: 0;
+}
+
+.meditazione-cloud__puff--a {
+  width: 38%;
+  height: 70%;
+  left: -8%;
+  top: 4%;
+  opacity: 0.85;
+}
+
+.meditazione-cloud__puff--b {
+  width: 44%;
+  height: 72%;
+  right: -10%;
+  top: -6%;
+  opacity: 0.75;
+}
+
+.meditazione-cloud__puff--c {
+  width: 52%;
+  height: 48%;
+  left: 24%;
+  bottom: -22%;
+  opacity: 0.6;
+}
+
+.meditazione-cloud__play {
+  display: inline-flex;
+  height: 3.1rem;
+  width: 3.1rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(139, 105, 20, 0.35);
+  background: linear-gradient(180deg, var(--accent) 0%, #6f5410 100%);
+  color: #fffefb;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.25) inset,
+    0 8px 22px rgba(139, 105, 20, 0.28);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    filter 0.18s ease;
+}
+
+.meditazione-cloud__restart {
+  display: inline-flex;
+  height: 1.85rem;
+  width: 1.85rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(28, 25, 23, 0.12);
+  background: rgba(255, 254, 251, 0.95);
+  color: var(--ink-muted);
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.meditazione-cloud__restart:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: #fffefb;
+}
+
+.meditazione-cloud__restart:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 2px;
+}
+
+.meditazione-cloud__track {
+  position: relative;
+  display: flex;
+  height: 1.35rem;
+  flex: 1;
+  align-items: center;
+  touch-action: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.meditazione-cloud__track::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 0.35rem;
+  transform: translateY(-50%);
+  border-radius: 9999px;
+  background: rgba(28, 25, 23, 0.12);
+}
+
+.meditazione-cloud__track-fill {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  height: 0.35rem;
+  max-width: 100%;
+  transform: translateY(-50%);
+  border-radius: 9999px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+.meditazione-cloud__track-thumb {
+  position: absolute;
+  top: 50%;
+  width: 0.95rem;
+  height: 0.95rem;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  border: 1.5px solid rgba(139, 105, 20, 0.55);
+  background: #fffefb;
+  box-shadow: 0 1px 5px rgba(28, 25, 23, 0.2);
+  pointer-events: none;
+}
+
+.meditazione-cloud__track.is-disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.meditazione-cloud__track:focus-visible {
+  outline: none;
+}
+
+.meditazione-cloud__track:focus-visible .meditazione-cloud__track-thumb {
+  box-shadow:
+    0 0 0 4px var(--accent-soft),
+    0 1px 5px rgba(28, 25, 23, 0.2);
+}
+
+.meditazione-cloud__play:hover {
+  transform: translateY(-2px) scale(1.03);
+  filter: brightness(1.05);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.3) inset,
+    0 12px 28px rgba(139, 105, 20, 0.34);
+}
+
+.meditazione-cloud__play:active {
+  transform: scale(0.96);
+}
+
+.meditazione-cloud__play:focus-visible {
+  outline: 3px solid var(--accent-soft);
+  outline-offset: 4px;
+}
+
+@keyframes meditazione-cloud-drift {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meditazione-cloud {
+    animation: none;
+  }
+
+  .meditazione-cloud__play {
+    transition: none;
+  }
+
+  .meditazione-cloud__play:hover {
+    transform: none;
+  }
+}
