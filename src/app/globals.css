@@ -819,3 +819,123 @@ html[data-church] body {
     transform: none;
   }
 }
+
+/* —— Barre audio meditazioni quotidiane —— */
+.meditazione-audio-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  border-radius: 1.15rem;
+  border: 1px solid rgba(28, 25, 23, 0.1);
+  background:
+    linear-gradient(165deg, #fffefb 0%, var(--paper) 55%, var(--paper-deep) 100%);
+  padding: 0.85rem 1rem;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 8px 22px rgba(28, 25, 23, 0.05);
+}
+
+.meditazione-audio-bar__play {
+  display: inline-flex;
+  height: 2.65rem;
+  width: 2.65rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(139, 105, 20, 0.35);
+  background: linear-gradient(180deg, var(--accent) 0%, #6f5410 100%);
+  color: #fffefb;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.25) inset,
+    0 6px 16px rgba(139, 105, 20, 0.24);
+  transition:
+    transform 0.18s ease,
+    filter 0.18s ease;
+}
+
+.meditazione-audio-bar__play:hover {
+  transform: translateY(-1px) scale(1.03);
+  filter: brightness(1.05);
+}
+
+.meditazione-audio-bar__play:active {
+  transform: scale(0.96);
+}
+
+.meditazione-audio-bar__play:focus-visible {
+  outline: 3px solid var(--accent-soft);
+  outline-offset: 3px;
+}
+
+.meditazione-audio-bar__track {
+  position: relative;
+  display: flex;
+  height: 1.35rem;
+  flex: 1;
+  align-items: center;
+  touch-action: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.meditazione-audio-bar__track::before {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  top: 50%;
+  height: 0.35rem;
+  transform: translateY(-50%);
+  border-radius: 9999px;
+  background: rgba(28, 25, 23, 0.12);
+}
+
+.meditazione-audio-bar__fill {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  height: 0.35rem;
+  max-width: 100%;
+  transform: translateY(-50%);
+  border-radius: 9999px;
+  background: var(--accent);
+  pointer-events: none;
+}
+
+.meditazione-audio-bar__thumb {
+  position: absolute;
+  top: 50%;
+  width: 0.9rem;
+  height: 0.9rem;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  border: 1.5px solid rgba(139, 105, 20, 0.55);
+  background: #fffefb;
+  box-shadow: 0 1px 5px rgba(28, 25, 23, 0.2);
+  pointer-events: none;
+}
+
+.meditazione-audio-bar__track.is-disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.meditazione-audio-bar__track:focus-visible {
+  outline: none;
+}
+
+.meditazione-audio-bar__track:focus-visible .meditazione-audio-bar__thumb {
+  box-shadow:
+    0 0 0 4px var(--accent-soft),
+    0 1px 5px rgba(28, 25, 23, 0.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meditazione-audio-bar__play {
+    transition: none;
+  }
+
+  .meditazione-audio-bar__play:hover {
+    transform: none;
+  }
+}

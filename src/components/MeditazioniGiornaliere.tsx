@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   MEDITAZIONI_GIORNI,
   type MeditazioneGiorno,
 } from "@/lib/meditazione-avvento";
+import { MeditazioneAudioBar } from "@/components/MeditazioneAudioBar";
 import {
   MEDITAZIONE_PAUSE_GIORNALIERI,
   pauseCeTempo,
@@ -77,17 +78,20 @@ export function MeditazioniGiornaliere() {
     [now],
   );
 
-  const registerAudio = (key: string, el: HTMLAudioElement | null) => {
-    if (el) audioRefs.current.set(key, el);
-    else audioRefs.current.delete(key);
-  };
+  const registerAudio = useCallback(
+    (key: string, el: HTMLAudioElement | null) => {
+      if (el) audioRefs.current.set(key, el);
+      else audioRefs.current.delete(key);
+    },
+    [],
+  );
 
-  const onPartPlay = (key: string) => {
+  const onPartPlay = useCallback((key: string) => {
     pauseCeTempo();
     audioRefs.current.forEach((el, k) => {
       if (k !== key && !el.paused) el.pause();
     });
-  };
+  }, []);
 
   if (MEDITAZIONI_GIORNI.length === 0) {
     return (
@@ -133,25 +137,18 @@ export function MeditazioniGiornaliere() {
             {g.audio.length > 0 || g.immagini.length > 0 ? (
               <div className="mt-5 flex flex-col gap-5 md:flex-row md:items-start md:gap-8">
                 {g.audio.length > 0 ? (
-                  <div className="min-w-0 flex-1 space-y-4 md:max-w-md">
+                  <div className="min-w-0 flex-1 space-y-3 md:max-w-md">
                     {g.audio.map((part, index) => {
                       const key = `${g.id}-${index}`;
                       return (
-                        <div key={key}>
-                          <p className="mb-1.5 text-sm font-medium text-[var(--ink-muted)]">
-                            {part.etichetta}
-                          </p>
-                          <audio
-                            ref={(el) => registerAudio(key, el)}
-                            className="w-full"
-                            controls
-                            preload="metadata"
-                            src={part.src}
-                            onPlay={() => onPartPlay(key)}
-                          >
-                            Il tuo browser non supporta l&apos;audio.
-                          </audio>
-                        </div>
+                        <MeditazioneAudioBar
+                          key={key}
+                          audioKey={key}
+                          src={part.src}
+                          label={part.etichetta}
+                          onPlay={onPartPlay}
+                          registerAudio={registerAudio}
+                        />
                       );
                     })}
                   </div>

@@ -83,11 +83,11 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
     audio: [
       {
         src: "/meditazioni/meditazione-27-novembre-2026-1parte.mp4",
-        etichetta: "1ª parte",
+        etichetta: "Prima parte meditazione 27 novembre",
       },
       {
         src: "/meditazioni/meditazione-27-novembre-2026-2parte.mp4",
-        etichetta: "2ª parte",
+        etichetta: "Seconda parte meditazione 27 novembre",
       },
     ],
     immagini: [
