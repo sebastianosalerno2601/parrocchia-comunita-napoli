@@ -59,16 +59,40 @@ export const CANZONE_CE_TEMPO_TITOLO = "C'è Tempo";
 /**
  * Meditazioni quotidiane (audio + foto).
  * Appariranno dalla data/ora indicata (Europe/Rome, tipicamente ore 21:00).
- * Verranno aggiunte quando le riceverai.
  */
+export type MeditazioneAudio = {
+  src: string;
+  etichetta: string;
+};
+
 export type MeditazioneGiorno = {
   id: string;
-  /** ISO 8601 con offset o Z — es. "2026-11-30T21:00:00+01:00" */
+  /** ISO 8601 con offset — es. "2026-11-27T21:00:00+01:00" */
   unlockAt: string;
   titolo: string;
-  audioSrc?: string;
+  audio: MeditazioneAudio[];
   immagini: string[];
   testo?: string;
 };
 
-export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [];
+export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
+  {
+    id: "2026-11-27",
+    unlockAt: "2026-11-27T21:00:00+01:00",
+    titolo: "Prima meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-27-novembre-2026-1parte.mp4",
+        etichetta: "1ª parte",
+      },
+      {
+        src: "/meditazioni/meditazione-27-novembre-2026-2parte.mp4",
+        etichetta: "2ª parte",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/venerdi-27-novembre-1foto.jpeg",
+      "/meditazioni/foto-meditazioni/venerdi-27-novembre-2foto.jpeg",
+    ],
+  },
+];
