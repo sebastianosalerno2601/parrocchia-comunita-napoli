@@ -95,4 +95,68 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
       "/meditazioni/foto-meditazioni/venerdi-27-novembre-2foto.jpeg",
     ],
   },
+  {
+    id: "2026-11-28",
+    unlockAt: "2026-11-28T21:00:00+01:00",
+    titolo: "Preparazione all'avvento",
+    audio: [
+      {
+        src:
+          "/meditazioni/" +
+          encodeURIComponent(
+            "Preparazione avvento sabato 28 novembre 1.m4a.mp4",
+          ),
+        etichetta: "Prima parte meditazione 28 novembre",
+      },
+      {
+        src:
+          "/meditazioni/" +
+          encodeURIComponent(
+            "Preparazione avvento sabato 28 novembre 2.m4a.mp4",
+          ),
+        etichetta: "Seconda parte meditazione 28 novembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/foto-meditazioni-venerdi-28-novembre-1foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-11-30",
+    unlockAt: "2026-11-30T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src:
+          "/meditazioni/" +
+          encodeURIComponent("Meditazione 30 Novembre 2026 audio.mp4"),
+        etichetta: "Meditazione 30 novembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/" +
+        encodeURIComponent("Meditazione 30 Novembre 2026 prima foto.jpeg"),
+      "/meditazioni/foto-meditazioni/" +
+        encodeURIComponent("Meditazione 30 Novembre 2026 seconda foto.jpeg"),
+    ],
+  },
+  {
+    id: "2026-12-01",
+    unlockAt: "2026-12-01T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src:
+          "/meditazioni/" +
+          encodeURIComponent("Meditazione 1 Dicembre 2026 audio.mp4"),
+        etichetta: "Meditazione 1 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/" +
+        encodeURIComponent("Meditazione 1 Dicembre 2026 prima foto.jpeg"),
+      "/meditazioni/foto-meditazioni/" +
+        encodeURIComponent("Meditazione 1 Dicembre 2026 seconda foto.jpeg"),
+    ],
+  },
 ];
