@@ -74,7 +74,10 @@ export function MeditazioniGiornaliere() {
   }, [lightbox]);
 
   const unlocked = useMemo(
-    () => MEDITAZIONI_GIORNI.filter((g) => isUnlocked(g, now)),
+    () =>
+      MEDITAZIONI_GIORNI.filter((g) => isUnlocked(g, now)).sort(
+        (a, b) => Date.parse(b.unlockAt) - Date.parse(a.unlockAt),
+      ),
     [now],
   );
 
@@ -123,7 +126,7 @@ export function MeditazioniGiornaliere() {
         {unlocked.map((g) => (
           <li key={g.id} className="border-t border-[var(--nav-border)] pt-8">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
-              {new Date(g.unlockAt).toLocaleDateString("it-IT", {
+              {new Date(`${g.id}T12:00:00+01:00`).toLocaleDateString("it-IT", {
                 weekday: "long",
                 day: "numeric",
                 month: "long",

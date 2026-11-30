@@ -58,7 +58,8 @@ export const CANZONE_CE_TEMPO_TITOLO = "C'è Tempo";
 
 /**
  * Meditazioni quotidiane (audio + foto).
- * Appariranno dalla data/ora indicata (Europe/Rome, tipicamente ore 21:00).
+ * Regola: la meditazione del giorno D esce il giorno prima (D-1) alle 21:00 Europe/Rome.
+ * `id` = giorno della meditazione (YYYY-MM-DD); `unlockAt` = sera precedente.
  */
 export type MeditazioneAudio = {
   src: string;
@@ -67,7 +68,7 @@ export type MeditazioneAudio = {
 
 export type MeditazioneGiorno = {
   id: string;
-  /** ISO 8601 con offset — es. "2026-11-27T21:00:00+01:00" */
+  /** ISO 8601 — sera precedente alle 21:00, es. meditazione 30/11 → 2026-11-29T21:00:00+01:00 */
   unlockAt: string;
   titolo: string;
   audio: MeditazioneAudio[];
@@ -78,7 +79,7 @@ export type MeditazioneGiorno = {
 export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
   {
     id: "2026-11-27",
-    unlockAt: "2026-11-27T21:00:00+01:00",
+    unlockAt: "2026-11-26T21:00:00+01:00",
     titolo: "Prima meditazione d'avvento",
     audio: [
       {
@@ -97,7 +98,7 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
   },
   {
     id: "2026-11-28",
-    unlockAt: "2026-11-28T21:00:00+01:00",
+    unlockAt: "2026-11-27T21:00:00+01:00",
     titolo: "Preparazione all'avvento",
     audio: [
       {
@@ -123,7 +124,7 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
   },
   {
     id: "2026-11-30",
-    unlockAt: "2026-11-30T21:00:00+01:00",
+    unlockAt: "2026-11-29T21:00:00+01:00",
     titolo: "Meditazione d'avvento",
     audio: [
       {
@@ -142,7 +143,7 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
   },
   {
     id: "2026-12-01",
-    unlockAt: "2026-12-01T21:00:00+01:00",
+    unlockAt: "2026-11-30T21:00:00+01:00",
     titolo: "Meditazione d'avvento",
     audio: [
       {
@@ -160,3 +161,4 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
     ],
   },
 ];
+
