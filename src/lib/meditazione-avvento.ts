@@ -295,6 +295,204 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
       "/meditazioni/foto-meditazioni/meditazione-10-dicembre-seconda-foto.jpeg",
     ],
   },
+  {
+    id: "2026-12-11",
+    unlockAt: "2026-12-10T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-11-dicembre-audio.mp4",
+        etichetta: "Meditazione 11 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-11-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-11-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-12",
+    unlockAt: "2026-12-11T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-12-dicembre-audio.mp4",
+        etichetta: "Meditazione 12 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-12-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-12-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-13",
+    unlockAt: "2026-12-12T21:00:00+01:00",
+    titolo: "Domenica d'avvento",
+    audio: [],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-13-dicembre-prima-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-14",
+    unlockAt: "2026-12-13T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-14-dicembre-audio.mp4",
+        etichetta: "Meditazione 14 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-14-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-14-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-15",
+    unlockAt: "2026-12-14T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-15-dicembre-audio.mp4",
+        etichetta: "Meditazione 15 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-15-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-15-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-16",
+    unlockAt: "2026-12-15T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-16-dicembre-audio.mp4",
+        etichetta: "Meditazione 16 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-16-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-16-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-17",
+    unlockAt: "2026-12-16T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-17-dicembre-audio.mp4",
+        etichetta: "Meditazione 17 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-17-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-17-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-18",
+    unlockAt: "2026-12-17T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-18-dicembre-audio.mp4",
+        etichetta: "Meditazione 18 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-18-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-18-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-19",
+    unlockAt: "2026-12-18T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-19-dicembre-audio.mp4",
+        etichetta: "Meditazione 19 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-19-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-19-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-20",
+    unlockAt: "2026-12-19T21:00:00+01:00",
+    titolo: "Domenica d'avvento",
+    audio: [],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-20-dicembre-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-21",
+    unlockAt: "2026-12-20T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-21-dicembre-audio.mp4",
+        etichetta: "Meditazione 21 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-21-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-21-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-22",
+    unlockAt: "2026-12-21T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-22-dicembre-audio.mp4",
+        etichetta: "Meditazione 22 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-22-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-22-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-23",
+    unlockAt: "2026-12-22T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-23-dicembre-audio.mp4",
+        etichetta: "Meditazione 23 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-23-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-23-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-24",
+    unlockAt: "2026-12-23T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-24-dicembre-audio.mp4",
+        etichetta: "Meditazione 24 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-24-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-24-dicembre-seconda-foto.jpeg",
+    ],
+  },
 ];
 
 
