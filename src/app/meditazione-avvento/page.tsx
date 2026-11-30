@@ -25,8 +25,8 @@ export default function MeditazioneAvventoPage() {
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-[var(--ink-muted)] sm:text-lg">
           Un spazio per ascoltare, fermarsi e preparare il cuore. La canzone
-          ti accompagna mentre scorri; le meditazioni quotidiane si sveleranno
-          giorno dopo giorno, alle 21:00.
+          ti accompagna mentre scorri; ogni sera alle 21:00 esce la meditazione
+          del giorno successivo.
         </p>
       </header>
 
@@ -38,7 +38,8 @@ export default function MeditazioneAvventoPage() {
           Percorso quotidiano
         </h2>
         <p className="mx-auto mt-3 max-w-lg text-center text-sm leading-relaxed text-[var(--ink-muted)] sm:text-base">
-          Ogni giorno, alle 21:00, comparirà un audio con le foto abbinate.
+          Alle 21:00 esce la meditazione del giorno dopo (es. il 29 alle 21:00
+          quella del 30). Restano tutte consultabili, dalla più recente.
         </p>
         <MeditazioniGiornaliere />
       </section>

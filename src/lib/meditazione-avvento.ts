@@ -58,8 +58,14 @@ export const CANZONE_CE_TEMPO_TITOLO = "C'è Tempo";
 
 /**
  * Meditazioni quotidiane (audio + foto).
- * Regola: la meditazione del giorno D esce il giorno prima (D-1) alle 21:00 Europe/Rome.
- * `id` = giorno della meditazione (YYYY-MM-DD); `unlockAt` = sera precedente.
+ *
+ * Finestra (Europe/Rome): la meditazione del giorno D vale
+ * da (D-1) ore 21:00 fino a D ore 21:00 (poi esce quella di D+1).
+ * Esempio: meditazione 30/11 → dal 29/11 21:00 al 30/11 21:00.
+ *
+ * `id` = giorno della meditazione (YYYY-MM-DD);
+ * `unlockAt` = inizio finestra = (D-1)T21:00.
+ * Restano in elenco anche dopo (dalla più recente).
  */
 export type MeditazioneAudio = {
   src: string;
@@ -68,7 +74,7 @@ export type MeditazioneAudio = {
 
 export type MeditazioneGiorno = {
   id: string;
-  /** ISO 8601 — sera precedente alle 21:00, es. meditazione 30/11 → 2026-11-29T21:00:00+01:00 */
+  /** Inizio pubblicazione: (D-1) alle 21:00 — es. 30/11 → 2026-11-29T21:00:00+01:00 */
   unlockAt: string;
   titolo: string;
   audio: MeditazioneAudio[];
@@ -160,5 +166,135 @@ export const MEDITAZIONI_GIORNI: MeditazioneGiorno[] = [
         encodeURIComponent("Meditazione 1 Dicembre 2026 seconda foto.jpeg"),
     ],
   },
+  {
+    id: "2026-12-02",
+    unlockAt: "2026-12-01T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-2-dicembre-audio.mp4",
+        etichetta: "Meditazione 2 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-2-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-2-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-03",
+    unlockAt: "2026-12-02T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-3-dicembre-audio.mp4",
+        etichetta: "Meditazione 3 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-3-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-3-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-04",
+    unlockAt: "2026-12-03T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-4-dicembre-audio.mp4",
+        etichetta: "Meditazione 4 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-4-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-4-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-05",
+    unlockAt: "2026-12-04T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-5-dicembre-audio.mp4",
+        etichetta: "Meditazione 5 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-5-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-5-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-06",
+    unlockAt: "2026-12-05T21:00:00+01:00",
+    titolo: "Domenica d'avvento",
+    audio: [],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-6-dicembre-prima-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-07",
+    unlockAt: "2026-12-06T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-7-dicembre-audio.mp4",
+        etichetta: "Meditazione 7 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-7-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-7-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-08",
+    unlockAt: "2026-12-07T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-8-dicembre-audio.mp4",
+        etichetta: "Meditazione 8 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-8-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-8-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-09",
+    unlockAt: "2026-12-08T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-9-dicembre-audio.mp4",
+        etichetta: "Meditazione 9 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-9-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-9-dicembre-seconda-foto.jpeg",
+    ],
+  },
+  {
+    id: "2026-12-10",
+    unlockAt: "2026-12-09T21:00:00+01:00",
+    titolo: "Meditazione d'avvento",
+    audio: [
+      {
+        src: "/meditazioni/meditazione-10-dicembre-audio.mp4",
+        etichetta: "Meditazione 10 dicembre",
+      },
+    ],
+    immagini: [
+      "/meditazioni/foto-meditazioni/meditazione-10-dicembre-prima-foto.jpeg",
+      "/meditazioni/foto-meditazioni/meditazione-10-dicembre-seconda-foto.jpeg",
+    ],
+  },
 ];
+
 
