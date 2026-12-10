@@ -67,7 +67,7 @@ export default function Home() {
               href="/lettera-natale"
               className="inline-flex min-h-12 items-center justify-center rounded-full border border-(--accent) bg-(--paper)/85 px-6 py-3 text-sm font-semibold tracking-[0.08em] text-(--accent) shadow-sm transition hover:-translate-y-0.5 hover:bg-(--accent) hover:text-background focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-(--accent)"
             >
-              LETTERA DI NATALE 2026
+              Lettera in preparazione del Natale
             </Link>
             <Link
               href="/orari"

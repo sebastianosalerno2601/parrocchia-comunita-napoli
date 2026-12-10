@@ -30,7 +30,7 @@ export function LetteraNataleFlipBook() {
     <LetterFlipBook
       sectionId="lettera-natale"
       eyebrow="Comunità parrocchiale"
-      title="Lettera di Natale 2026"
+      title="Lettera in preparazione del Natale"
       subtitle="Una nascita per l’insieme: il messaggio di Don Alessandro e il calendario delle celebrazioni."
       pages={PAGES}
       pageWidth={PAGE_WIDTH}
