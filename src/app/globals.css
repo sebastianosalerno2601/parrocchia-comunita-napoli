@@ -333,7 +333,7 @@ html[data-church] body {
 .letter-flipbook-stage {
   display: flex;
   justify-content: center;
-  min-height: 23.125rem;
+  min-height: min(42rem, 78vh);
   perspective: 1800px;
 }
 
