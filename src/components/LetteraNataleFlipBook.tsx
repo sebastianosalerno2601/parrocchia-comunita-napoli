@@ -4,10 +4,6 @@ import { LetterFlipBook } from "@/components/LetterFlipBook";
 
 const PAGES = [
   {
-    src: "/lettera-natale/Foglio1.png",
-    alt: "Lettera di Natale 2026 — calendario celebrazioni",
-  },
-  {
     src: "/lettera-natale/Foglio2.png",
     alt: "Lettera di Natale 2026 — messaggio del parroco",
   },
@@ -18,6 +14,10 @@ const PAGES = [
   {
     src: "/lettera-natale/Foglio4.png",
     alt: "Lettera di Natale 2026 — auguri e firme",
+  },
+  {
+    src: "/lettera-natale/Foglio1.png",
+    alt: "Lettera di Natale 2026 — calendario celebrazioni",
   },
 ] as const;
 
